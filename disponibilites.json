@@ -111,13 +111,13 @@
     "debut": "2027-03-06",
     "fin": "2027-03-13",
     "prix": 350,
-    "statut": "disponible"
+    "statut": "reserve"
   },
   {
     "debut": "2027-03-13",
     "fin": "2027-03-20",
     "prix": 350,
-    "statut": "disponible"
+    "statut": "reserve"
   },
   {
     "debut": "2027-03-20",
