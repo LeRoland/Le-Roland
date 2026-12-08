@@ -92,14 +92,14 @@
   {
     "debut": "2027-02-13",
     "fin": "2027-02-20",
-    "prix": 450,
-    "statut": "reserve"
+    "prix": 500,
+    "statut": "disponible"
   },
   {
     "debut": "2027-02-20",
     "fin": "2027-02-27",
-    "prix": 450,
-    "statut": "reserve"
+    "prix": 500,
+    "statut": "disponible"
   },
   {
     "debut": "2027-02-27",
