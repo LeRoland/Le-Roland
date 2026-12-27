@@ -1,161 +1,29 @@
 [
-  {
-    "debut": "2026-08-08",
-    "fin": "2026-08-15",
-    "prix": 250,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2026-08-18",
-    "fin": "2026-08-24",
-    "prix": 250,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2026-09-12",
-    "fin": "2026-09-19",
-    "prix": 250,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2026-09-19",
-    "fin": "2026-09-26",
-    "prix": 250,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2026-10-17",
-    "fin": "2026-10-26",
-    "prix": 250,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2026-12-05",
-    "fin": "2026-12-12",
-    "prix": 350,
-    "statut": "disponible"
-  },
-  {
-    "debut": "2026-12-12",
-    "fin": "2026-12-19",
-    "prix": 350,
-    "statut": "disponible"
-  },
-  {
-    "debut": "2026-12-19",
-    "fin": "2026-12-26",
-    "prix": 450,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2026-12-26",
-    "fin": "2027-01-02",
-    "prix": 450,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2027-01-02",
-    "fin": "2027-01-09",
-    "prix": 350,
-    "statut": "disponible"
-  },
-  {
-    "debut": "2027-01-09",
-    "fin": "2027-01-16",
-    "prix": 350,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2027-01-16",
-    "fin": "2027-01-23",
-    "prix": 350,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2027-01-23",
-    "fin": "2027-01-30",
-    "prix": 400,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2027-01-30",
-    "fin": "2027-02-06",
-    "prix": 450,
-    "statut": "disponible"
-  },
-  {
-    "debut": "2027-02-06",
-    "fin": "2027-02-13",
-    "prix": 450,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2027-02-13",
-    "fin": "2027-02-20",
-    "prix": 500,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2027-02-20",
-    "fin": "2027-02-27",
-    "prix": 500,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2027-02-27",
-    "fin": "2027-03-06",
-    "prix": 450,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2027-03-06",
-    "fin": "2027-03-13",
-    "prix": 350,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2027-03-13",
-    "fin": "2027-03-20",
-    "prix": 350,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2027-03-20",
-    "fin": "2027-03-27",
-    "prix": 350,
-    "statut": "disponible"
-  },
-  {
-    "debut": "2027-03-27",
-    "fin": "2027-04-03",
-    "prix": 350,
-    "statut": "disponible"
-  },
-  {
-    "debut": "2027-04-03",
-    "fin": "2027-04-10",
-    "prix": 350,
-    "statut": "disponible"
-  },
-  {
-    "debut": "2027-04-17",
-    "fin": "2027-04-24",
-    "prix": 350,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2027-07-03",
-    "fin": "2027-07-17",
-    "prix": 600,
-    "statut": "reserve"
-  },
-  {
-    "debut": "2027-08-02",
-    "fin": "2027-08-15",
-    "prix": 600,
-    "statut": "reserve"
-  }
-    {"debut": "2027-07-05", "fin": "2027-07-17", "prix": 300, "statut": "reserve"},
+  {"debut": "2026-08-08", "fin": "2026-08-15", "prix": 250, "statut": "reserve"},
+  {"debut": "2026-08-18", "fin": "2026-08-24", "prix": 250, "statut": "reserve"},
+  {"debut": "2026-09-12", "fin": "2026-09-19", "prix": 250, "statut": "reserve"},
+  {"debut": "2026-09-19", "fin": "2026-09-26", "prix": 250, "statut": "reserve"},
+  {"debut": "2026-10-17", "fin": "2026-10-26", "prix": 250, "statut": "reserve"},
+  {"debut": "2026-12-05", "fin": "2026-12-12", "prix": 350, "statut": "disponible"},
+  {"debut": "2026-12-12", "fin": "2026-12-19", "prix": 350, "statut": "disponible"},
+  {"debut": "2026-12-19", "fin": "2026-12-26", "prix": 450, "statut": "reserve"},
+  {"debut": "2026-12-26", "fin": "2027-01-02", "prix": 450, "statut": "reserve"},
+  {"debut": "2027-01-02", "fin": "2027-01-09", "prix": 350, "statut": "disponible"},
+  {"debut": "2027-01-09", "fin": "2027-01-16", "prix": 350, "statut": "reserve"},
+  {"debut": "2027-01-16", "fin": "2027-01-23", "prix": 350, "statut": "reserve"},
+  {"debut": "2027-01-23", "fin": "2027-01-30", "prix": 400, "statut": "reserve"},
+  {"debut": "2027-01-30", "fin": "2027-02-06", "prix": 450, "statut": "disponible"},
+  {"debut": "2027-02-06", "fin": "2027-02-13", "prix": 450, "statut": "reserve"},
+  {"debut": "2027-02-13", "fin": "2027-02-20", "prix": 500, "statut": "reserve"},
+  {"debut": "2027-02-20", "fin": "2027-02-27", "prix": 500, "statut": "reserve"},
+  {"debut": "2027-02-27", "fin": "2027-03-06", "prix": 450, "statut": "reserve"},
+  {"debut": "2027-03-06", "fin": "2027-03-13", "prix": 350, "statut": "reserve"},
+  {"debut": "2027-03-13", "fin": "2027-03-20", "prix": 350, "statut": "reserve"},
+  {"debut": "2027-03-20", "fin": "2027-03-27", "prix": 350, "statut": "disponible"},
+  {"debut": "2027-03-27", "fin": "2027-04-03", "prix": 350, "statut": "disponible"},
+  {"debut": "2027-04-03", "fin": "2027-04-10", "prix": 350, "statut": "disponible"},
+  {"debut": "2027-04-17", "fin": "2027-04-24", "prix": 350, "statut": "reserve"},
+  {"debut": "2027-07-05", "fin": "2027-07-17", "prix": 300, "statut": "reserve"},
   {"debut": "2027-07-17", "fin": "2027-07-24", "prix": 300, "statut": "disponible"},
   {"debut": "2027-07-24", "fin": "2027-07-31", "prix": 300, "statut": "disponible"},
   {"debut": "2027-08-02", "fin": "2027-08-15", "prix": 300, "statut": "reserve"},

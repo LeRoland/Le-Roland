@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avis des voyageurs — Le Roland</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body >
+<header id="siteHeader" class="solid"><a class="brand" href="index.html" style="text-decoration:none">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 19L8 8L11.5 14L14 10L22 19H2Z" stroke="#C7A671" stroke-width="1.6" stroke-linejoin="round"/></svg>
+    Le Roland
+  </a><nav id="mainNav"><a href="index.html">Accueil</a><a href="petit-roland.html">Le petit Roland</a><a href="grand-roland.html">Le grand Roland</a><a href="avis.html">Avis</a><a href="histoire.html">Histoire du Roland</a></nav><button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button></header>
+<section class="reviews page-top" id="avis">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Ils y sont allés</div>
+      <h2>Avis des voyageurs</h2>
+      <p>Un avis à partager après votre séjour ? Le formulaire ci-dessous envoie votre message directement au propriétaire, qui le publie ici après lecture.</p>
+    </div>
+
+    <div class="reviews-layout">
+      <div class="reviews-list" id="reviewsList">
+       </div>
+
+      <form id="reviewForm" class="review-form">
+        <h3>Laisser un avis</h3>
+        <div>
+          <label for="rev-nom">Prénom</label>
+          <input type="text" id="rev-nom" name="nom" required>
+        </div>
+        <div><label for="rev-logement">Logement</label><select id="rev-logement" name="logement"><option>Le petit Roland</option><option>Le grand Roland</option></select></div>
+        <div>
+          <label for="rev-note">Note</label>
+          <select id="rev-note" name="note" required>
+            <option value="5 étoiles">★★★★★ Excellent</option>
+            <option value="4 étoiles">★★★★ Très bien</option>
+            <option value="3 étoiles">★★★ Correct</option>
+            <option value="2 étoiles">★★ Décevant</option>
+            <option value="1 étoile">★ Mauvais</option>
+          </select>
+        </div>
+        <div>
+          <label for="rev-texte">Votre avis</label>
+          <textarea id="rev-texte" name="texte" placeholder="Votre séjour, en quelques mots..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-dark">Envoyer mon avis</button>
+        <p id="reviewStatus"></p>
+      </form>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">Le Roland</div>
+      <div class="footer-links" style="flex-wrap:wrap"><a href="index.html">Accueil</a><a href="petit-roland.html">Le petit Roland</a><a href="grand-roland.html">Le grand Roland</a><a href="avis.html">Avis</a><a href="histoire.html">Histoire du Roland</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>SCI 3MK — 124 La Côte, 27680 Marais-Vernier — SIREN 939 042 404 — N° d'enregistrement 73116002251DP</span>
+      <span>Fontcouverte-la-Toussuire · La Rochette · Les Sybelles</span>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+<script data-goatcounter="https://leroland.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+</body>
+</html>

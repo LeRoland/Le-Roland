@@ -2,21 +2,25 @@
   {
     "nom": "Laura",
     "note": 5,
-    "texte": "Super séjour dans ce chalet ! 🏔️ L'appartement est vraiment top : très agréable, confortable, bien équipé et avec une vue magnifique sur les montagnes. Tout est pensé pour passer un excellent séjour en famille ou entre amis. L’emplacement est idéal pour profiter pleinement de la station. Nous avons adoré notre séjour et nous reviendrons avec grand plaisir ! 😊"
+    "texte": "Super séjour dans ce chalet ! 🏔️ L'appartement est vraiment top : très agréable, confortable, bien équipé et avec une vue magnifique sur les montagnes. Tout est pensé pour passer un excellent séjour en famille ou entre amis. L’emplacement est idéal pour profiter pleinement de la station. Nous avons adoré notre séjour et nous reviendrons avec grand plaisir ! 😊",
+    "logement": "Le petit Roland"
   },
   {
     "nom": "Carole L.",
     "note": 5,
-    "texte": "Un petit cocon bien cosy ! Idéalement situé pour découvrir la montagne et de très jolis randonnées ! Chaleureux, propre, idéalement situé c'est avec grand plaisir que nous y reviendrons! "
+    "texte": "Un petit cocon bien cosy ! Idéalement situé pour découvrir la montagne et de très jolis randonnées ! Chaleureux, propre, idéalement situé c'est avec grand plaisir que nous y reviendrons! ",
+    "logement": "Le petit Roland"
   },
   {
     "nom": "Rudy D",
     "note": 5,
-    "texte": "Logement très agréable et très bien équipé. Nous reviendrons avec plaisir "
+    "texte": "Logement très agréable et très bien équipé. Nous reviendrons avec plaisir ",
+    "logement": "Le petit Roland"
   },
   {
     "nom": "Michel C",
     "note": 5,
-    "texte": "Magnifique séjour en couple avec une vue imprenable sur les Aiguilles d'Arves "
+    "texte": "Magnifique séjour en couple avec une vue imprenable sur les Aiguilles d'Arves ",
+    "logement": "Le petit Roland"
   }
 ]

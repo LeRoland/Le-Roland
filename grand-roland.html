@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Le grand Roland — Chalet à La Rochette</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-logement="Le grand Roland" data-dispos="disponibilites-grand.json">
+<header id="siteHeader" class=""><a class="brand" href="index.html" style="text-decoration:none">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 19L8 8L11.5 14L14 10L22 19H2Z" stroke="#C7A671" stroke-width="1.6" stroke-linejoin="round"/></svg>
+    Le Roland
+  </a><nav id="mainNav"><a href="index.html">Accueil</a><a href="petit-roland.html">Le petit Roland</a><a href="grand-roland.html">Le grand Roland</a><a href="avis.html">Avis</a><a href="histoire.html">Histoire du Roland</a></nav><button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button></header>
+<section class="hero short"><img src="photos/IMG_7453.jpeg" alt="Le grand Roland"><div class="hero-content"><h1>Le grand Roland</h1><p class="lede">Le chalet à La Rochette, à louer à partir du 30 janvier 2027.</p></div></section><section><div class="wrap"><div class="section-head"><h2>Jusqu'à 15 personnes, face aux Aiguilles d'Arves</h2><p>Dans le salon-séjour, une baie vitrée de 6 m offre une vue complètement dégagée sur les Aiguilles d'Arves.</p></div>
+<div class="intro-grid" style="margin-bottom:40px"><ul class="amenities"><li><span class="amenity-title">Couchages</span></li><li><span class="dot"></span>Suite parentale (lit double)</li><li><span class="dot"></span>Chambre : 1 lit double et 1 lit simple</li><li><span class="dot"></span>Chambre : 4 lits simples</li><li><span class="dot"></span>Mezzanine : canapé convertible 2 personnes</li><li><span class="dot"></span>2 espaces avec chauffeuse 1 personne</li><li><span class="dot"></span>2 couchages d'appoint dans le séjour</li></ul><ul class="amenities"><li><span class="amenity-title">Salles d'eau et WC</span></li><li><span class="dot"></span>Salle d'eau de la suite parentale</li><li><span class="dot"></span>Seconde salle d'eau avec WC</li><li><span class="dot"></span>WC indépendant</li></ul></div>
+<div class="gallery"><figure><img src="photos/IMG_7540.jpeg" alt="Mezzanine"><figcaption>Mezzanine </figcaption></figure><figure><img src="photos/IMG_7541.jpeg" alt="Chambre"><figcaption>Chambre de l'étage</figcaption></figure><figure><img src="photos/IMG_7544.jpeg" alt="Chambre sous pente"><figcaption>Chambre sous pente</figcaption></figure></div></div></section>  <section class="availability" id="disponibilites">
+  <div class="wrap">
+
+    <div class="section-head">
+      <div class="eyebrow">Le grand Roland</div>
+      <h2>Disponibilités & tarifs</h2>
+      <p>
+        Consultez les disponibilités semaine par semaine.
+        Cliquez sur une date pour afficher les détails.
+      </p>
+    </div>
+
+    <div class="calendar-card">
+
+      <div class="calendar-header">
+        <button type="button" id="prevMonth" class="calendar-arrow">‹</button>
+
+        <div>
+          <div class="calendar-month" id="calendarMonth"></div>
+          <div class="calendar-subtitle">
+            Arrivées le samedi · départ le samedi
+          </div>
+        </div>
+
+        <button type="button" id="nextMonth" class="calendar-arrow">›</button>
+      </div>
+
+      <div class="calendar-legend">
+        <span>
+          <i class="legend-dot available"></i>
+          Disponible
+        </span>
+
+        <span>
+          <i class="legend-dot reserved"></i>
+          Réservé
+        </span>
+
+        <span>
+          <i class="legend-dot blocked"></i>
+          Indisponible
+        </span>
+      </div>
+
+      <div class="calendar-weekdays">
+        <div>Lun</div>
+        <div>Mar</div>
+        <div>Mer</div>
+        <div>Jeu</div>
+        <div>Ven</div>
+        <div>Sam</div>
+        <div>Dim</div>
+      </div>
+
+      <div id="calendarGrid" class="calendar-grid"></div>
+
+      <div id="calendarDetails" class="calendar-details">
+        <div class="calendar-details-empty">
+          Cliquez sur une date pour voir les disponibilités.
+        </div>
+     </div>
+ </div>
+  </div>
+</section>
+
+<svg class="peaks dark" viewBox="0 0 1200 46" preserveAspectRatio="none"><path d="M0,46 L0,30 L140,10 L230,34 L330,4 L420,30 L520,16 L620,36 L760,2 L880,28 L980,12 L1080,32 L1200,18 L1200,46 Z"/></svg>
+
+<section class="booking" id="reserver">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Réservation directe</div>
+      <h2>Pas de plateforme, pas de commission</h2>
+      <p>On échange directement : vous décrivez votre séjour, je reviens vers vous avec la disponibilité et les modalités.</p>
+    </div>
+    <div class="booking-grid">
+      <div class="booking-side reveal">
+        <h3>Comment ça se passe</h3>
+        <p>Envoyez votre demande ci-contre avec les dates souhaitées. Réponse sous 48h avec confirmation de disponibilité, acompte de 30&nbsp;% à la réservation, solde avant l'arrivée. </p>
+        <div class="contact-card">
+          <div class="eyebrow">Contact direct</div>
+          <div class="name">Kevin</div>
+          <a href="tel:+33635342990">06 35 34 29 90</a>
+          <a href="mailto:Sci3mk@gmail.com">Sci3mk@gmail.com</a>
+        </div>
+      </div>
+      <form id="bookingForm" class="reveal">
+        <div class="form-row">
+          <div>
+            <label for="nom">Nom et prénom</label>
+            <input type="text" id="nom" name="nom" required>
+          </div>
+          <div>
+            <label for="tel">Téléphone</label>
+            <input type="tel" id="tel" name="tel" required>
+          </div>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="arrivee">Date d'arrivée souhaitée</label>
+            <input type="date" id="arrivee" name="arrivee" required>
+          </div>
+          <div>
+            <label for="depart">Date de départ souhaitée</label>
+            <input type="date" id="depart" name="depart" required>
+          </div>
+        </div>
+        <div>
+          <label for="personnes">Nombre de personnes</label>
+          <input type="number" id="personnes" name="personnes" min="1" max="15" required>
+        </div>
+        <div>
+          <label for="message">Message (optionnel)</label>
+          <textarea id="message" name="message" placeholder="Animal avec vous, ménage en option, questions diverses..."></textarea>
+        </div>
+        <div class="form-foot">
+          <p class="form-note">En envoyant, votre messagerie s'ouvre avec un message pré-rempli à destination du propriétaire — rien n'est envoyé automatiquement depuis cette page.</p>
+          <button type="submit" class="btn btn-dark">Envoyer la demande</button>
+        </div>
+        <p id="formStatus"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">Le Roland</div>
+      <div class="footer-links" style="flex-wrap:wrap"><a href="index.html">Accueil</a><a href="petit-roland.html">Le petit Roland</a><a href="grand-roland.html">Le grand Roland</a><a href="avis.html">Avis</a><a href="histoire.html">Histoire du Roland</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>SCI 3MK — 124 La Côte, 27680 Marais-Vernier — SIREN 939 042 404 — N° d'enregistrement 73116002251DP</span>
+      <span>Fontcouverte-la-Toussuire · La Rochette · Les Sybelles</span>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+<script data-goatcounter="https://leroland.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+</body>
+</html>
