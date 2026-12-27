@@ -8,6 +8,14 @@ on:
         required: true
         type: string
 
+      logement:
+        description: "Logement"
+        required: true
+        type: choice
+        options:
+          - "Le petit Roland"
+          - "Le grand Roland"
+
       note:
         description: "Note (1 à 5)"
         required: true
@@ -38,6 +46,7 @@ jobs:
       - name: Ajouter l'avis
         env:
           NOM: ${{ inputs.nom }}
+          LOGEMENT: ${{ inputs.logement }}
           NOTE: ${{ inputs.note }}
           TEXTE: ${{ inputs.texte }}
         run: |
@@ -52,6 +61,7 @@ jobs:
 
           avis.append({
               "nom": os.environ["NOM"],
+              "logement": os.environ["LOGEMENT"],
               "note": int(os.environ["NOTE"]),
               "texte": os.environ["TEXTE"]
           })
